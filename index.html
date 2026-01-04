@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Leçon 1 - Introduction à Scratch</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 30px;
+        }
+        h2 {
+            color: #2980b9;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .note {
+            background-color: #e8f0fe;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+            margin: 15px 0;
+        }
+        .exercice {
+            background-color: #fef9e7;
+            padding: 10px;
+            border-left: 5px solid #f1c40f;
+            margin: 15px 0;
+        }
+        .important {
+            color: #c0392b;
+            font-weight: bold;
+        }
+        img{
+            width: 600px;
+            margin: 20px 100px;
+        }
+        .filigrane {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 5rem;
+            color: #f87183; /* rose clair */
+            opacity: 0.15;
+            z-index: 0;
+            pointer-events: none;
+            user-select: none;
+        }
+        /* Boutons de choix */
+.exercice button {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 8px 0;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #ecf0f1;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Effet au survol */
+.exercice button:hover {
+    background-color: #d6eaf8;
+    transform: scale(1.02);
+}
+
+/* Message de réponse */
+.exercice p[id] {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Bonne réponse */
+.bonne {
+    color: #27ae60;
+}
+
+/* Mauvaise réponse */
+.mauvaise {
+    color: #c0392b;
+}
+
+    </style>
+    <script>
+function bonneReponse(id) {
+    document.getElementById(id).innerHTML = "✅ Bonne réponse !";
+    document.getElementById(id).style.color = "green";
+}
+
+function mauvaiseReponse(id) {
+    document.getElementById(id).innerHTML = "❌ Essaie encore !";
+    document.getElementById(id).style.color = "red";
+}
+</script>
+
+</head>
+<body>
+<div class="filigrane">Hamdaoui Fethia</div>
+    <h4>Professeur : Hamdaoui Fethia</h4>
+    <h1>Introduction à Scratch</h1>
+
+    
+
+    <h2>🖥️ 1. Qu’est-ce que Scratch ?</h2>
+    <p>Scratch est un logiciel de programmation visuelle qui permet de créer des jeux, des animations et des histoires interactives facilement, sans écrire du code complexe.</p>
+
+    <div class="note">
+        Scratch utilise des blocs que l'on assemble comme des pièces de puzzle pour créer un programme.
+    </div>
+
+    <h2>🧩 2. L’interface de Scratch</h2>
+    <ul>
+        <li><strong>La scène</strong> : zone où les lutins agissent.</li>
+        <li><strong>Le lutin</strong> : personnage ou objet que vous programmez.</li>
+        <li><strong>Les scripts</strong> : blocs de code que vous assemblez.</li>
+        <li><strong>Les costumes</strong> : apparence du lutin (peut changer).</li>
+        <li><strong>Les sons</strong> : bruitages ou musiques associés à un lutin.</li>
+    </ul>
+   <img  src="interface.png">
+    <h2>⚙️ 3. Premier programme avec Scratch</h2>
+    <p>Pour commencer, nous allons créer un programme simple où un lutin dit "Bonjour" et avance de quelques pas.</p>
+
+    <div class="exercice">
+        <h3>💡 Exercice :</h3>
+        <p>Créer un script qui fait les actions suivantes :</p>
+        <ol>
+            <li>Quand le drapeau vert est cliqué,</li>
+            <li>Le lutin dit <strong>« Bonjour ! »</strong> pendant 2 secondes,</li>
+            <li>Puis il avance de 50 pas,</li>
+            <li>Et change de costume.</li>
+        </ol>
+        <p><span class="important">Astuce :</span> Utilisez les blocs suivants :</p>
+        <ul>
+            <li><code>quand drapeau vert cliqué</code></li>
+            <li><code>dire "Bonjour !" pendant 2 secondes</code></li>
+            <li><code>avancer de 50</code></li>
+            <li><code>changer de costume</code></li>
+        </ul>
+    </div>
+
+    <h2>✅ À retenir</h2>
+    <ul>
+        <li>Scratch est un outil visuel adapté aux débutants.</li>
+        <li>Un projet Scratch est constitué de lutins et de scripts.</li>
+        <li>On assemble des blocs pour programmer les actions du lutin.</li>
+        <li>Les blocs sont classés par catégories : mouvement, apparence, son, etc.</li>
+    </ul>
+
+    <div class="note">
+        Prochaine leçon : <strong>Séquences et Événements</strong> — Apprendre à enchaîner les actions.
+    </div>
+</div>
+<h2>🎮 Teste tes connaissances sur Scratch</h2>
+
+<div class="exercice">
+    <h3>Question 1</h3>
+    <p>Scratch est :</p>
+    <button onclick="bonneReponse('q1')">Un logiciel de programmation visuelle</button>
+    <button onclick="mauvaiseReponse('q1')">Un jeu vidéo</button>
+    <button onclick="mauvaiseReponse('q1')">Un navigateur internet</button>
+    <p id="q1"></p>
+</div>
+
+<div class="exercice">
+    <h3>Question 2</h3>
+    <p>Comment programme-t-on dans Scratch ?</p>
+    <button onclick="mauvaiseReponse('q2')">En écrivant du texte</button>
+    <button onclick="bonneReponse('q2')">En assemblant des blocs</button>
+    <button onclick="mauvaiseReponse('q2')">Avec un clavier spécial</button>
+    <p id="q2"></p>
+</div>
+
+<div class="exercice">
+    <h3>Question 3</h3>
+    <p>Quel élément agit sur la scène ?</p>
+    <button onclick="bonneReponse('q3')">Le lutin</button>
+    <button onclick="mauvaiseReponse('q3')">Le décor</button>
+    <button onclick="mauvaiseReponse('q3')">La souris</button>
+    <p id="q3"></p>
+</div>
+
+<div class="exercice">
+    <h3>Question 4</h3>
+    <p>Quel bloc permet de démarrer un programme ?</p>
+    <button onclick="bonneReponse('q4')">Quand le drapeau vert est cliqué</button>
+    <button onclick="mauvaiseReponse('q4')">Avancer de 10 pas</button>
+    <button onclick="mauvaiseReponse('q4')">Dire Bonjour</button>
+    <p id="q4"></p>
+</div>
+<div class="exercice">
+    <h3>Question 5</h3>
+    <p>Quel bloc permet de faire parler un lutin ?</p>
+    <button onclick="bonneReponse('q5')">Dire "Bonjour"</button>
+    <button onclick="mauvaiseReponse('q5')">Avancer de 10 pas</button>
+    <button onclick="mauvaiseReponse('q5')">Changer de costume</button>
+    <p id="q5"></p>
+</div>
+
+
+<div class="exercice">
+    <h3>Question 6</h3>
+    <p>Où se déroule l’action d’un lutin ?</p>
+    <button onclick="bonneReponse('q7')">Sur la scène</button>
+    <button onclick="mauvaiseReponse('q7')">Dans le script</button>
+    <button onclick="mauvaiseReponse('q7')">Dans le menu costumes</button>
+    <p id="q7"></p>
+</div>
+
+
+
+</body>
+</html>
